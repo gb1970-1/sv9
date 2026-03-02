@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Someone Picked Your Vibe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1: TEASER -->
+<section id="s1" class="screen active">
+  <div class="center">
+    <div class="eyes">👀</div>
+    <h1>someone picked your vibe</h1>
+    <p class="sub">maybe someone you know</p>
+    <button id="startBtn" class="primary">tap to see</button>
+  </div>
+</section>
+
+<!-- SCREEN 2: HOLD -->
+<section id="s2" class="screen">
+  <div class="center">
+    <div class="eyes">👀</div>
+    <h2>hold to reveal</h2>
+    <p class="sub">how people see you</p>
+
+    <div id="holdCircle">HOLD</div>
+
+    <button id="backBtn" class="ghost">back</button>
+  </div>
+</section>
+
+<!-- SCREEN 3: RESULT -->
+<section id="s3" class="screen">
+  <div class="center">
+    <div class="eyes">👀</div>
+    <h2 id="percent">72%</h2>
+    <p id="vibeText">calm × mysterious</p>
+
+    <div class="actions">
+      <button id="shareBtn" class="primary">share story</button>
+      <button id="againBtn" class="ghost">again</button>
+    </div>
+
+    <div class="actions">
+      <button id="iceBtn" class="secondary">icebreaker</button>
+      <button id="duoBtn" class="secondary">duo selfie</button>
+    </div>
+
+    <div class="selfie">
+      <label>📸 selfie vibe check</label>
+      <input type="file" accept="image/*">
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
